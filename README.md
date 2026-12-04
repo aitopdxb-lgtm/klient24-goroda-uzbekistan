@@ -31,3 +31,11 @@
 
 Canonical: https://klient24.online/goroda.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-kalkulyator-poter](https://github.com/aitopdxb-lgtm/klient24-kalkulyator-poter) — гайд из базы Клиент24 (CORE-30)
+- [klient24-lidogeneraciya-kafe](https://github.com/aitopdxb-lgtm/klient24-lidogeneraciya-kafe) — гайд из базы Клиент24 (CORE-30)
+- [klient24-lidogeneraciya-oteli](https://github.com/aitopdxb-lgtm/klient24-lidogeneraciya-oteli) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
